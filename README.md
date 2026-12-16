@@ -1,5 +1,8 @@
 # Festas Litúrgicas – Grupo Perussi
 
+
+![Tela do plugin](screenshots/festas-liturgicas-grupo-perussi.png)
+
 Plugin WordPress com as **festas litúrgicas do Vatican News** por mês: imagem, introdução e história completa em dropdown na própria página.
 
 - Shortcode `[festas_liturgicas]`
