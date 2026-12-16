@@ -1,0 +1,109 @@
+/* Festas Litúrgicas — Grupo Perussi */
+.festas-liturgicas-gp {
+  max-width: 860px;
+  margin: 0 auto;
+  font-family: inherit;
+  color: inherit;
+  line-height: 1.65;
+}
+.festas-gp-title {
+  font-size: 1.9rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: .02em;
+}
+.festas-gp-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  align-items: center;
+  justify-content: center;
+  padding: .9rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid #e5ddd0;
+  border-radius: 12px;
+  background: #faf7f1;
+}
+.festas-gp-form { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: center; }
+.festas-gp-label { font-size: .9rem; }
+.festas-gp-mes-select {
+  padding: .45rem .6rem;
+  border: 1px solid #c9c0b2;
+  border-radius: 8px;
+  font: inherit;
+}
+.festas-gp-btn {
+  display: inline-block;
+  padding: .5rem .9rem;
+  border-radius: 999px;
+  border: 1px solid #8a6d1b;
+  background: #fff;
+  color: #6b5312;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .92rem;
+  cursor: pointer;
+}
+.festas-gp-btn:hover { background: #f3ead2; }
+.festas-gp-ver { background: #8a6d1b; color: #fff; }
+.festas-gp-ver:hover { background: #755d16; }
+.festas-gp-hoje-btn { border-style: dashed; }
+.festas-gp-mes-titulo {
+  font-size: 1.5rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  margin: 0 0 1rem;
+}
+
+.festas-gp-lista { display: grid; gap: 1.25rem; }
+.festas-gp-card {
+  padding: 1.1rem 1.2rem;
+  border: 1px solid #e5ddd0;
+  border-radius: 12px;
+  background: #fffdf6;
+}
+.festas-gp-data { display: flex; gap: .5rem; align-items: baseline; }
+.festas-gp-dia { font-size: 1.8rem; font-weight: 800; line-height: 1; color: #8a6d1b; }
+.festas-gp-mes-nome { font-weight: 600; text-transform: capitalize; }
+.festas-gp-card-imagem { margin: .75rem 0; }
+.festas-gp-card-imagem img { width: 100%; height: auto; display: block; border-radius: 10px; }
+.festas-gp-card-nome { font-size: 1.25rem; margin: 0 0 .5rem; }
+.festas-gp-intro p { margin: 0 0 .6rem; }
+.festas-gp-ler-mais { font-weight: 600; margin: .5rem 0 0; }
+.festas-gp-link-origem { font-weight: 400; font-size: .9rem; margin-left: .75rem; }
+.festas-gp-detalhe {
+  margin-top: .9rem;
+  padding-top: .9rem;
+  border-top: 1px solid #e5ddd0;
+}
+.festas-gp-detalhe p { margin: 0 0 .7rem; }
+.festas-gp-detalhe h2 { font-size: 1.15rem; margin: 1.1rem 0 .5rem; }
+
+.festas-gp-festa { margin-bottom: 1.5rem; }
+.festas-gp-imagem { margin: 0 0 1rem; }
+.festas-gp-imagem img { width: 100%; height: auto; display: block; border-radius: 12px; }
+.festas-gp-nome { font-size: 1.6rem; text-align: center; margin: 0 0 .9rem; }
+.festas-gp-texto p { margin: 0 0 .7rem; }
+.festas-gp-texto h2 { font-size: 1.15rem; margin: 1.1rem 0 .5rem; }
+.festas-gp-nota { font-size: .9rem; opacity: .8; }
+.festas-gp-erro {
+  padding: 1rem;
+  border: 1px solid #e0b4b4;
+  background: #fdf3f3;
+  border-radius: 12px;
+}
+.festas-gp-footer {
+  margin-top: 1.5rem;
+  padding-top: .9rem;
+  border-top: 1px solid #e5ddd0;
+  font-size: .88rem;
+  text-align: center;
+  opacity: .85;
+}
+.festas-gp-footer p { margin: .2rem 0; }
+
+@media (max-width: 600px) {
+  .festas-gp-nav { flex-direction: column; }
+  .festas-gp-nome { font-size: 1.35rem; }
+}
